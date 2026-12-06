@@ -1,0 +1,64 @@
+/* دفتر الملاحظات الدافئ — متغيرات الألوان والخطوط */
+:root {
+  --bg: #F6F3EB;
+  --surface: #FFFDF8;
+  --surface-alt: #EFEAE0;
+  --surface-tint: #F9F6EE;
+  --ink: #1F2924;
+  --muted: #4D5A52;
+  --border: #DDD6C7;
+  --border-strong: #C5BA9F;
+  --primary: #2B5944;
+  --primary-hover: #214635;
+  --primary-soft: #E5EFEA;
+  --primary-ink: #FFFDF8;
+  --accent: #B34525;
+  --accent-hover: #96381D;
+  --accent-soft: #F9EAE5;
+  --accent-text: #96371B;
+  --accent-ink: #FFFDF8;
+  --highlight-bg: #F7E8B5;
+  --highlight-ink: #2A2108;
+  --rule-line: rgba(168, 156, 134, 0.32);
+  --spine: #D8CEB8;
+  --paper-shadow: 0 2px 10px rgba(31, 41, 36, 0.06), 0 1px 2px rgba(31, 41, 36, 0.04);
+  --stack-shadow-1: 0 4px 12px rgba(31, 41, 36, 0.07);
+  --stack-shadow-2: 0 10px 24px rgba(31, 41, 36, 0.09);
+  --focus-ring: 0 0 0 3px rgba(43, 89, 68, 0.36);
+  --font-display: 'Reem Kufi', 'Noto Naskh Arabic', sans-serif;
+  --font-body: 'Noto Naskh Arabic', Tahoma, sans-serif;
+  --radius-lg: 14px;
+  --radius-md: 10px;
+  --radius-sm: 6px;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast: 150ms;
+  --dur-med: 240ms;
+}
+
+html[data-theme="dark"] {
+  --bg: #141916;
+  --surface: #1D2420;
+  --surface-alt: #252E29;
+  --surface-tint: #19201C;
+  --ink: #EDEAE0;
+  --muted: #A4B2AA;
+  --border: #2D3832;
+  --border-strong: #3E4D45;
+  --primary: #72B898;
+  --primary-hover: #86C7AA;
+  --primary-soft: #21362C;
+  --primary-ink: #111714;
+  --accent: #E88366;
+  --accent-hover: #F0967C;
+  --accent-soft: #3B241E;
+  --accent-text: #F2A088;
+  --accent-ink: #141916;
+  --highlight-bg: #4A3E1A;
+  --highlight-ink: #F8EAC1;
+  --rule-line: rgba(164, 178, 170, 0.14);
+  --spine: #2B3630;
+  --paper-shadow: 0 2px 12px rgba(0, 0, 0, 0.28), 0 1px 3px rgba(0, 0, 0, 0.2);
+  --stack-shadow-1: 0 6px 16px rgba(0, 0, 0, 0.32);
+  --stack-shadow-2: 0 12px 28px rgba(0, 0, 0, 0.42);
+  --focus-ring: 0 0 0 3px rgba(114, 184, 152, 0.42);
+}
