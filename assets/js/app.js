@@ -18,6 +18,8 @@ function updateThemeUI() {
   const cur = store.getTheme();
   document.documentElement.setAttribute('data-theme', cur);
   if (themeLabel) themeLabel.textContent = cur === 'dark' ? 'الوضع النهاري' : 'الوضع الليلي';
+  const metaTheme = document.getElementById('theme-color-meta');
+  if (metaTheme) metaTheme.setAttribute('content', cur === 'dark' ? '#141916' : '#F6F3EB');
 }
 
 function updateHardBadge() {
@@ -167,6 +169,10 @@ function init() {
   setupDialogLightDismiss();
   window.addEventListener('hashchange', renderRoute);
   renderRoute();
+
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  }
 }
 
 init();

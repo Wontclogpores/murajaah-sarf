@@ -65,6 +65,11 @@ button {
   cursor: pointer;
 }
 
+button, a, summary {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
 button:disabled {
   cursor: not-allowed;
   opacity: 0.55;
@@ -120,12 +125,13 @@ summary:focus-visible {
   z-index: 40;
   background-color: var(--surface);
   border-bottom: 1px solid var(--border);
+  padding-top: env(safe-area-inset-top);
 }
 
 .topbar-inner {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 10px 16px;
+  padding: 10px max(16px, env(safe-area-inset-right)) 10px max(16px, env(safe-area-inset-left));
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -262,13 +268,13 @@ summary:focus-visible {
   max-width: 1200px;
   width: 100%;
   margin: 0 auto;
-  padding: 24px 16px 64px;
+  padding: 24px max(16px, env(safe-area-inset-right)) 64px max(16px, env(safe-area-inset-left));
 }
 
 .footer-bar {
   border-top: 1px solid var(--border);
   background-color: var(--surface-tint);
-  padding: 16px;
+  padding: 16px 16px calc(16px + env(safe-area-inset-bottom));
   text-align: center;
   font-size: 0.88rem;
   color: var(--muted);
