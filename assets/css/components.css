@@ -354,6 +354,9 @@
   padding: 20px;
   box-shadow: var(--paper-shadow);
   margin-bottom: 24px;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 /* Default stacked collapsible outline for narrow containers / phones */

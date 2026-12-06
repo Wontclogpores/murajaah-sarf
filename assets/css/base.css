@@ -231,6 +231,17 @@ summary:focus-visible {
   font-weight: 700;
 }
 
+@media (max-width: 840px) {
+  .nav-tabs {
+    padding: 8px 12px;
+    gap: 4px;
+  }
+  .nav-tab {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+}
+
 .nav-tab-badge {
   display: inline-flex;
   align-items: center;
