@@ -84,15 +84,22 @@
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 22px 24px;
+  padding: 20px 22px;
   box-shadow: var(--paper-shadow);
   margin-bottom: 24px;
   display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 20px;
+  grid-template-columns: 1fr;
+  gap: 18px;
   align-items: center;
   position: relative;
   overflow: hidden;
+}
+
+@media (min-width: 980px) {
+  .desk-header {
+    grid-template-columns: minmax(300px, 1fr) auto;
+    padding: 22px 24px;
+  }
 }
 
 .desk-header::before {
@@ -247,6 +254,7 @@
 
 .notebook-top {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
@@ -259,6 +267,8 @@
   background-color: var(--surface-alt);
   padding: 2px 10px;
   border-radius: var(--radius-sm);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .notebook-scope {

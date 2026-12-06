@@ -75,10 +75,15 @@ a:focus-visible,
 textarea:focus-visible,
 input:focus-visible,
 select:focus-visible,
-summary:focus-visible,
-[tabindex]:focus-visible {
+summary:focus-visible {
   outline: none;
   box-shadow: var(--focus-ring);
+}
+
+#view-heading:focus,
+#view-heading:focus-visible {
+  outline: none;
+  box-shadow: none;
 }
 
 .sr-only {
@@ -199,9 +204,9 @@ summary:focus-visible,
 .nav-tab {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
   min-height: 44px;
-  padding: 8px 14px;
+  padding: 8px 12px;
   border: 1px solid transparent;
   border-radius: var(--radius-md);
   background-color: transparent;
